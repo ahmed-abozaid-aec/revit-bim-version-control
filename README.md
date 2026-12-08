@@ -42,7 +42,7 @@ In the demo structural model, comparing **V001 with V002** gives **14 added, 2 r
 
 The same camera in the 3D timeline, with the slider at each end:
 
-![The same view at V001 and at V002: green elements appear, blue elements move](evidence/screenshots/bimvc-3d-compare.png)
+![The same 3D view at V001 and at V002: red elements are removed, green elements are added, blue elements are edited or moved](evidence/screenshots/bimvc-3d-compare.png)
 
 | Comparison | Added | Removed | Edited/Moved | Unchanged |
 |---|---|---|---|---|
