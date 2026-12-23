@@ -13,7 +13,7 @@ Stores versions of a Revit model, shows what changed between any two of them, in
 
 **[▶ Watch the 2-minute walkthrough on YouTube](https://youtu.be/Ogbf9FTEbPg)**: storing versions, the comparison, filters and report, the version tree, the 3D timeline, a restore and an MEP model.
 
-**[Read the full case study](https://ahmed20abozaid24-sudo.github.io/bim-version-control/)** on the portfolio website.
+**[Read the full case study](https://ahmed-abozaid-aec.github.io/bim-version-control/)** on the portfolio website.
 
 *Short version: [23-second demo clip](evidence/demo/bimvc-demo.mp4).*
 
@@ -160,4 +160,4 @@ A console test runner registers 232 entries: 208 single tests and 24 groups. The
 
 ---
 
-[Ahmed Abozaid](https://github.com/ahmed20abozaid24-sudo) · BIM Developer · [Portfolio](https://ahmed20abozaid24-sudo.github.io/) · Project documentation only. Source code is not included.
+[Ahmed Abozaid](https://github.com/ahmed-abozaid-aec) · BIM Developer · [Portfolio](https://ahmed-abozaid-aec.github.io/) · Project documentation only. Source code is not included.
