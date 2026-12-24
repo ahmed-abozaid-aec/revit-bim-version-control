@@ -132,7 +132,7 @@ flowchart LR
 - **No database.** Everything is stored in a `_BIMChangeTracker` folder next to the project: JSON for metadata, JSONL for streamed records, RVT for backups and GLB for the 3D cache. Writes are atomic and use file locks.
 - **The RVT file is what a restore uses.** The JSON records are the evidence for the comparison, and the GLB files are only for display.
 - **Revit work stays on Revit's thread.** The WPF windows reach the Revit API through one `ExternalEvent` service.
-- **The background agent runs outside Revit,** one instance per project. It watches for jobs and also polls every 5 seconds, up to 25 files per cycle, with 3 retries and a store for failed jobs.
+- **The background agent runs outside Revit,** one instance per project. It watches for jobs, retries the ones that fail and keeps a store for failed jobs.
 - **Data records are kept automatically** when a model is opened, saved or synchronized.
 - **The 3D viewer** is a local Three.js page inside WebView2. It loads the geometry in chunks and maps every object back to its Revit element.
 - 479 C# files and 5 XAML files across the 5 projects.
