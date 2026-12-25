@@ -7,7 +7,7 @@
 
 Stores versions of a Revit model, shows what changed between any two of them, in a table and in a 3D timeline, and restores an older version after taking a safety backup.
 
-*Team graduation project, ITI BIM Automation Developer program. Team of three. Built for Revit 2024.*
+*Team graduation project, ITI BIM Automation Development Track. Team of three. Built for Revit 2024.*
 
 ![The 3D Timeline Viewer: the slider moves from V001 to V002, each change state is hidden and shown, then one element is picked and boxed](evidence/screenshots/bimvc-demo.gif)
 
