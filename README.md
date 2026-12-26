@@ -52,12 +52,12 @@ The same camera in the 3D timeline, with the slider at each end:
 
 ## The four states
 
-| State | Rule | Colour in 3D |
+| State | Rule | Color in 3D |
 |---|---|---|
 | Added | The element exists only in the second version | Green `#35c46b` |
 | Removed | The element exists only in the first version | Red `#ef5350` |
 | Edited/Moved | In both versions, with a difference in geometry, location, type, level, room, workset or host | Blue `#42a5f5` |
-| Unchanged | In both versions, with no physical difference | Grey `#b0bec5` |
+| Unchanged | In both versions, with no physical difference | Gray `#b0bec5` |
 
 - There is one row per element, matched by its unique ID.
 - Geometry is compared in each element's own coordinates, so a moved element is not mistaken for a change in its shape.
@@ -156,7 +156,7 @@ A console test runner registers 232 entries: 208 single tests and 24 groups. The
 
 ## Third-party components
 
-[Three.js](https://threejs.org/) r184 (MIT licence) and [Microsoft Edge WebView2](https://developer.microsoft.com/microsoft-edge/webview2/).
+[Three.js](https://threejs.org/) r184 (MIT license) and [Microsoft Edge WebView2](https://developer.microsoft.com/microsoft-edge/webview2/).
 
 ---
 
