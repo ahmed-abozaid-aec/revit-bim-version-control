@@ -139,7 +139,7 @@ flowchart LR
 
 ## How it is tested
 
-A console test runner registers 232 entries: 208 single tests and 24 groups. They cover change detection, version comparison, backup and restore, the restore report, the four-state rules, the 3D timeline (GLB chunks, element mapping, the slider, the Revit bridge, performance), packaging and multi-user storage.
+A console test runner covers change detection, version comparison, backup and restore, the restore report, the four-state rules, the 3D timeline (GLB chunks, element mapping, the slider, the Revit bridge, performance), packaging and multi-user storage.
 
 ## Revit API used
 
